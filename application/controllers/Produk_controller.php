@@ -23,7 +23,7 @@ class Produk_controller extends CI_Controller
             die;
         }
         $data['produk'] = $produk;
-        $data['list_gambar'] = $this->produk_gambar_model->get_by_produk_id($id);
+        $data['list_gambar'] = $this->produk_gambar_model->get_by_id_produk($id);
         $data['kategori'] = $this->produk_kategori_model->get_by_id($produk['id_kategori']);
         $this->load->view('ecom/template/header');
         $this->load->view('ecom/produk_detail', $data);

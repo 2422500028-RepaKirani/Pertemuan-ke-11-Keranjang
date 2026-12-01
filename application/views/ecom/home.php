@@ -12,7 +12,7 @@
             <div class="col">
                 <div class="card shadow-sm">
                     <?php
-                    $gambar = $gambar_model->get_by_produk_id($value['id_produk']);
+                    $gambar = $gambar_model->get_by_id_produk($value['id_produk']);
                     ?>
                     <a href="<?= base_url('produk/') . $value['id_produk'] ?>">
                         <img src="<?= base_url('uploads') ?>/produk/<?= $gambar[0]['nama_gambar']; ?>" class="d-block w-100" alt="...">

@@ -13,11 +13,11 @@ class Keranjang_produk_model extends CI_Model
         return $query->result_array();
     }
 
-    public function get_by_produk_keranjang($keranjang_id, $produk_id)
+    public function get_by_produk_keranjang($id_keranjang, $id_produk)
     {
         return $this->db->get_where('keranjang_produk', [
-            'keranjang_id' => $keranjang_id,
-            'produk_id' => $produk_id
+            'id_keranjang' => $id_keranjang,
+            'id_produk' => $id_produk
         ])->row_array();
     }
 
@@ -36,10 +36,10 @@ class Keranjang_produk_model extends CI_Model
         return $query->row_array();
     }
 
-    // Ambil data berdasarkan keranjang_id
-    public function get_by_keranjang($keranjang_id)
+    // Ambil data berdasarkan id_keranjang
+    public function get_by_keranjang($id_keranjang)
     {
-        $this->db->where('keranjang_id', $keranjang_id);
+        $this->db->where('id_keranjang', $id_keranjang);
         $query = $this->db->get($this->_table);
         return $query->result_array();
     }

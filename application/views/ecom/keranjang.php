@@ -92,7 +92,7 @@
                     <td><strong>Rp <?= number_format($total) ?></strong></td>
                     <td>
                         <form action="<?= base_url('pesanan/tambah') ?>" method="post" onsubmit="return confirm('Yakin ingin checkout?');">
-                            <input type="hidden" name="keranjang_id" value="<?= $keranjang_id ?>">
+                            <input type="hidden" name="id_keranjang" value="<?= $id_keranjang ?>">
                             <button type="submit" class="btn btn-success btn-sm">Checkout</button>
                         </form>
                     </td>
